@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects | Digital Hub Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-50">
+
+    <nav class="bg-white shadow-sm p-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">DigitalHub<span class="text-slate-900">Studio</span></div>
+            <a href="index.html" class="text-slate-600 hover:text-blue-600 transition"><i class="fas fa-arrow-left mr-2"></i>Back to Home</a>
+        </div>
+    </nav>
+
+    <section class="py-20 container mx-auto px-6">
+        <h1 class="text-4xl font-bold text-center mb-12">Our Complete Portfolio</h1>
+        
+        <div class="flex justify-center space-x-4 mb-12" id="filter-buttons">
+            <button onclick="filterProjects('All')" class="px-6 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700">All</button>
+            <button onclick="filterProjects('Web Design')" class="px-6 py-2 bg-white border border-blue-600 text-blue-600 rounded-full hover:bg-blue-600 hover:text-white transition">Web Design</button>
+            <button onclick="filterProjects('Video Editing')" class="px-6 py-2 bg-white border border-blue-600 text-blue-600 rounded-full hover:bg-blue-600 hover:text-white transition">Video Editing</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="all-portfolio-grid">
+            </div>
+    </section>
+
+    <footer class="text-center py-6 bg-slate-100">
+        <p>&copy; 2026 Digital Hub Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="portfolio-script.js"></script>
+</body>
+</html>
