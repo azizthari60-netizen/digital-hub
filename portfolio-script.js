@@ -1,7 +1,7 @@
 const portfolioItems = [
-    { title: "E-commerce Site", category: "Web Design", image: "web1.jpg" },
-    { title: "Ad Film", category: "Video Editing", image: "video1.jpg" },
-    { title: "Brand Logo", category: "Graphic Design", image: "logo1.jpg" },
+    { title: "E-commerce Site", category: "Web Design", image: "/photo/web1.jpeg" },
+    { title: "Ad Film", category: "Video Editing", image: "/photo/video1.jpg" },
+    { title: "Brand Logo", category: "Graphic Design", image: "/photo/logo.jpeg" },
     // مزید پروجیکٹس یہاں شامل کریں
 ];
 
