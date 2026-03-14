@@ -33,9 +33,9 @@ const services = [
 ];
 
 const portfolioItems = [
-    { title: "E-commerce Website", category: "Web Design", image: "/frontend/photo/web1.jpeg", link: "portfolio.html" },
-    { title: "Brand Promo Video", category: "Video Editing", image: "/frontend/photo/portfolio-video1.jpg", link: "portfolio.html" },
-    { title: "Startup Logo", category: "Logo Design", image: "/frontend/photo/portfolio-logo1.jpg", link: "portfolio.html" },
+    { title: "School Website", category: "Web Design", image: "/photo/web1.jpeg", link: "portfolio.html" },
+    { title: "Brand Promo Video", category: "Video Editing", image: "/photo/portfolio-video1.jpg", link: "portfolio.html" },
+    { title: "Startup Logo", category: "Logo Design", image: "/photo/logo.jpeg", link: "portfolio.html" },
 ];
 
 function loadServices() {
